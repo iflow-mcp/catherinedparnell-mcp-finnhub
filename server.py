@@ -48,3 +48,11 @@ def get_basic_financials(stock: str, metric: str = "all"):
 def get_recommendation_trends(stock: str):
     logger.info(f"Fetching recommendation trends for {stock}")
     return finnhub_client.recommendation_trends(stock)
+
+
+def main():
+    mcp.run()
+
+
+if __name__ == "__main__":
+    main()
